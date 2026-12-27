@@ -7,6 +7,25 @@
 
 Plataforma de **área de membros** leve, responsiva e sem dependências de build ou banco de dados externo, desenvolvida para consultorias fitness centralizarem aulas em vídeo, guias de leitura, materiais para download, calculadora interativa e gestão de alunos em um único portal.
 
+![Home da Ares Área de Membros](docs/preview-home.png)
+
+---
+
+## Capturas de tela
+
+| Leitor Editorial de Aulas | Calculadora da Refeição Livre |
+| :---: | :---: |
+| ![Leitor de Aulas](docs/preview-aula.png) | ![Calculadora](docs/preview-calculadora.png) |
+
+| Painel Administrativo | Tela de Login & Primeiro Acesso |
+| :---: | :---: |
+| ![Painel Admin](docs/preview-admin.png) | ![Login](docs/preview-login.png) |
+
+<p align="center">
+  <strong>Versão Mobile (390px)</strong><br><br>
+  <img src="docs/preview-mobile.png" alt="Área de Membros no celular" width="320">
+</p>
+
 ---
 
 ## Principais funcionalidades
@@ -50,10 +69,17 @@ ares-membros/
 │   ├── img/                  # Logo e ícone
 │   ├── pdfs/                 # Pasta para PDFs próprios (ignorados no Git)
 │   └── media/                # Pasta para vídeos MP4 próprios (ignorados no Git)
-└── data/
-    ├── .htaccess             # Bloqueio HTTP direto ao diretório de dados
-    ├── users.example.json    # Usuários fictícios (admin + aluno demo)
-    └── content.example.json  # Estrutura de módulos e aulas sem links privados
+├── data/
+│   ├── .htaccess             # Bloqueio HTTP direto ao diretório de dados
+│   ├── users.example.json    # Usuários fictícios (admin + aluno demo)
+│   └── content.example.json  # Estrutura de módulos e aulas sem links privados
+└── docs/
+    ├── preview-home.png        # Home com vídeo de boas-vindas
+    ├── preview-aula.png        # Leitor editorial e lista de aulas
+    ├── preview-calculadora.png # Calculadora interativa da refeição livre
+    ├── preview-admin.png       # Painel administrativo de alunos
+    ├── preview-login.png       # Login por WhatsApp e primeiro acesso
+    └── preview-mobile.png      # Visualização responsiva mobile
 ```
 
 ---
