@@ -1,0 +1,7 @@
+.DS_Store
+data/users.json
+data/content.json
+assets/pdfs/*.pdf
+assets/media/*.mp4
+*.log
+*.zip

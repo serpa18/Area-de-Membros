@@ -1,0 +1,36 @@
+[
+  {
+    "id": "usr_demo_admin",
+    "name": "Admin Demo",
+    "phone": "11999990001",
+    "role": "admin",
+    "active": true,
+    "password_hash": "sha256:demo000011112222:f08715cf69506cd6c610e2aa9bce4df7f2f633e5c898a20f5b507833fe9192da",
+    "createdAt": "2026-01-01T09:00:00-03:00",
+    "progress": {
+      "completedLessons": [],
+      "lastLessonId": "1-0",
+      "calcMeta": 1600,
+      "calcOutras": 600,
+      "calcCustom": []
+    }
+  },
+  {
+    "id": "usr_demo_student",
+    "name": "Aluno Demo",
+    "phone": "11999990002",
+    "role": "student",
+    "active": true,
+    "password_hash": "sha256:demo333344445555:9e50dfb7699febfd6368eac8bada40d0f8d3a5e44e885bf61083bf1fe70eecef",
+    "createdAt": "2026-01-01T09:00:00-03:00",
+    "progress": {
+      "completedLessons": [
+        "1-0"
+      ],
+      "lastLessonId": "1-1",
+      "calcMeta": 1800,
+      "calcOutras": 700,
+      "calcCustom": []
+    }
+  }
+]

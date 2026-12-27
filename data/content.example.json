@@ -1,0 +1,300 @@
+{
+  "settings": {
+    "brandName": "Ares Consultoria Fitness",
+    "shortName": "Ares Team",
+    "heroEyebrow": "ÁREA DE MEMBROS OFICIAL",
+    "heroTitle": "Tudo da sua consultoria, em um só lugar.",
+    "heroSubtitle": "Acesse suas orientações, guias práticos, calculadora da refeição livre e o passo a passo de feedbacks sem precisar procurar links perdidos no WhatsApp.",
+    "whatsappSupportUrl": "https://wa.me/5500000000000?text=Ol%C3%A1%2C+sou+aluno(a)+da+consultoria",
+    "liveclinUrl": "https://app.exemplo.com.br/feedbacks",
+    "instagramUrl": "https://www.instagram.com/seuperfil/",
+    "supportNote": "Dúvidas sobre dieta, treino ou check-in? Fale diretamente com nossa equipe pelo WhatsApp no menu."
+  },
+  "modules": [
+    {
+      "id": "mod-1",
+      "numeral": "I",
+      "title": "Primeiros Passos & Feedbacks",
+      "description": "Assista às boas-vindas do Vinny, ative sua assistente virtual no WhatsApp e instale o sistema de feedbacks no celular.",
+      "inTrilha": true,
+      "lessons": [
+        {
+          "id": "1-0",
+          "title": "Boas-vindas à Consultoria Ares",
+          "duration": "Vídeo inicial",
+          "type": "video",
+          "summary": "Assista à mensagem de boas-vindas do Vinny e veja como aproveitar cada etapa do seu acompanhamento no Time Ares.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "videoPlaceholder": "O vídeo de boas-vindas do Vinny será adicionado aqui em breve. Enquanto isso, siga as etapas abaixo para iniciar sua consultoria.",
+          "article": [
+            {
+              "heading": "Bem-vindo(a) ao Time Ares",
+              "paragraphs": [
+                "Seja muito bem-vindo(a) à área de membros oficial da Ares Consultoria Fitness! Este portal foi criado para reunir tudo o que você precisa ao longo do seu acompanhamento: seus primeiros passos, ativação dos feedbacks semanais, sistema de dieta, guias práticos, calculadora da refeição livre e planilhas de treino.",
+                "Para começar com o pé direito, assista ao vídeo de boas-vindas acima e siga a Sua Trilha na ordem recomendada: primeiro ative a assistente virtual de feedbacks no WhatsApp e, em seguida, fixe o sistema de dieta e check-ins (app de feedbacks) na tela inicial do seu celular."
+              ]
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1-1",
+          "title": "Ative a Assistente Virtual de Feedbacks",
+          "duration": "2 min",
+          "type": "action",
+          "summary": "Autorize o envio automático dos seus lembretes e feedbacks semanais pelo WhatsApp.",
+          "videoType": "none",
+          "videoUrl": "",
+          "cta": {
+            "label": "Enviar autorização no WhatsApp",
+            "url": "https://wa.me/5500000000000?text=Ol%C3%A1+sou+aluno(a)+da+consultoria"
+          },
+          "article": [
+            {
+              "heading": "Por que essa etapa é obrigatória",
+              "paragraphs": [
+                "Para realizarmos seus feedbacks semanais com agilidade e nunca perdermos o acompanhamento da sua evolução, utilizamos uma assistente virtual integrada diretamente ao nosso WhatsApp de suporte. Sem a sua confirmação inicial, o sistema não consegue disparar mensagens nem enviar os lembretes de check-in.",
+                "O processo leva menos de trinta segundos. Primeiro, toque no botão abaixo para abrir a conversa com a mensagem padrão já preenchida (\"Olá sou paciente do(a) Ares\") e envie. Logo em seguida, o sistema responderá pedindo sua confirmação: basta selecionar a opção \"Sim, permito\"."
+              ]
+            },
+            {
+              "heading": "Checklist rápido",
+              "callout": "1. Clique no botão \"Enviar autorização no WhatsApp\" acima ou nesta página.\n2. Envie a mensagem automática sem alterar o texto.\n3. Ao receber a resposta da assistente, toque em \"Sim, permito\" para liberar seus feedbacks."
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1-2",
+          "title": "Transforme o Sistema de Dieta e Feedbacks em Aplicativo",
+          "duration": "3 min",
+          "type": "video",
+          "summary": "Veja no vídeo como fixar o App de Feedbacks na tela inicial do seu celular para acessar sua dieta em 1 toque.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "cta": {
+            "label": "Abrir App de Feedbacks (Dieta e Check-ins)",
+            "url": "https://app.exemplo.com.br/feedbacks"
+          },
+          "article": [
+            {
+              "heading": "Tenha sua dieta sempre à mão como um aplicativo",
+              "paragraphs": [
+                "Este é um passo extra, mas faz toda a diferença na rotina: em vez de procurar o link da sua dieta toda vez que for montar um prato ou fazer compras, você pode transformar o portal da Ares no app de feedbacks em um ícone na tela inicial do seu telefone, funcionando exatamente como um aplicativo nativo.",
+                "Para fazer isso, acesse o link do app de feedbacks (https://app.exemplo.com.br/feedbacks) no navegador do seu celular (Safari no iPhone ou Chrome no Android). Em seguida, toque no ícone de Compartilhar (ou no menu de três pontos no Android) e selecione a opção \"Adicionar à Tela de Início\". Confirme o nome e pronto: o atalho ficará salvo junto aos seus outros aplicativos."
+              ]
+            }
+          ],
+          "attachments": [],
+          "videoPlaceholder": "Adicione o link do YouTube no Painel Admin ou envie um MP4 em assets/media/."
+        }
+      ]
+    },
+    {
+      "id": "mod-2",
+      "numeral": "II",
+      "title": "Refeição Livre & Calculadora",
+      "description": "Aprenda a encaixar refeições livres sem prejudicar seus resultados e use a calculadora interativa.",
+      "inTrilha": true,
+      "lessons": [
+        {
+          "id": "2-1",
+          "title": "Como Reduzir Danos na Refeição Livre",
+          "duration": "Leitura 5 min",
+          "type": "guide",
+          "summary": "Estratégias práticas para antes, durante e depois da refeição livre, além de versões fit de lanches clássicos.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "videoPlaceholder": "Vídeo explicativo do Vinny sobre Refeição Livre será adicionado aqui assim que gravado.",
+          "article": [
+            {
+              "heading": "Por que a refeição livre existe — e o erro do \"dia do lixo\"",
+              "paragraphs": [
+                "A busca pelo equilíbrio alimentar é um desafio real para quem segue um planejamento estruturado, seja para ganho de massa muscular, emagrecimento ou saúde. Nesse cenário, a refeição livre cumpre um papel estratégico fundamental: ela melhora a adesão à dieta no longo prazo, alivia a relação emocional com a comida e permite socializar com amigos e família sem neuras.",
+                "O problema começa quando ela é tratada como um \"dia do lixo\". Primeiro porque nenhuma comida é lixo; segundo porque transformar uma refeição em um dia inteiro de exageros gera um excesso calórico capaz de anular o déficit acumulado na semana, além de provocar inflamação e retenção de líquidos devido ao pico de sódio e gorduras trans. A refeição livre é apenas uma refeição planejada — e quando bem feita, trabalha a favor da sua consistência."
+              ]
+            },
+            {
+              "heading": "Como a refeição livre afeta o corpo",
+              "paragraphs": [
+                "A resposta do organismo depende diretamente de três fatores em ordem de prioridade: a quantidade total de calorias ingeridas, a proporção dos macronutrientes (carboidratos, proteínas e gorduras) e a frequência com que essas refeições acontecem. Refeições carregadas simultaneamente em carboidratos refinados e gorduras saturadas em excesso tendem a piorar a sensibilidade à insulina ao longo do tempo, favorecendo o acúmulo de gordura e sobrecarregando a saúde metabólica.",
+                "Por isso, controlar o tamanho das porções, fazer escolhas mais inteligentes dentro do próprio cardápio livre e respeitar o espaçamento semanal são os segredos para aproveitar o momento sem travar seus resultados."
+              ]
+            },
+            {
+              "heading": "Antes, durante e depois: o protocolo prático",
+              "paragraphs": [
+                "A preparação começa horas antes. Não pule refeições ao longo do dia na tentativa de \"guardar calorias\": chegar à refeição livre morrendo de fome quase sempre leva ao descontrole. Mantenha suas refeições anteriores normalmente, priorizando proteínas magras e fibras para garantir saciedade. Sempre que possível, encaixe um treino de alta intensidade (musculação ou cardio) entre 2 e 4 horas antes da refeição livre — isso melhora a sensibilidade à insulina e faz o corpo aproveitar melhor os carboidratos extras. Além disso, beba pelo menos 600 ml de água antes de sair para comer.",
+                "Durante a refeição, desacelere: mastigue bem e preste atenção aos sinais de saciedade, pois o prazer está ligado à experiência completa e não apenas ao volume no prato. Evite combinações hipercalóricas de carboidrato + gordura ruim em excesso; prefira um hambúrguer com batatas ou uma pizza de massa fina isoladamente, em vez de acumular entradas, prato principal e sobremesa pesada de uma vez só. Nas bebidas, dê preferência a refrigerantes zero ou sucos pouco calóricos, evitando açúcar líquido e excesso de álcool.",
+                "No dia seguinte, o foco é reequilibrar sem extremismos. Beba de 2 a 3 litros de água ao longo do dia para ajudar a reduzir a retenção de líquidos, mantenha seus treinos ativos e volte imediatamente para o seu plano alimentar normal — jamais faça jejuns forçados ou cortes drásticos para tentar compensar."
+              ]
+            },
+            {
+              "heading": "Redução de danos a longo prazo e substituições inteligentes",
+              "paragraphs": [
+                "Para que a estratégia seja sustentável, a frequência ideal fica entre 1 e 2 refeições livres por semana, evitando fazê-las em dias consecutivos para dar tempo ao corpo de se recuperar. Sempre que possível, alinhe o saldo calórico semanal usando nossa Calculadora da Refeição Livre e observe no check-in como seu físico responde a cada escolha — lembrando que comida nunca é vilã.",
+                "Quando quiser matar a vontade em casa com menos impacto calórico, aposte em versões equilibradas: tacos integrais feitos com Rap10 integral, carne magra, guacamole caseiro e pico de gallo fresco; hambúrguer fit com pão integral, carne magra, maionese caseira de abacate e batata-doce assada no lugar da frita; ou esfirras de frango com massa integral e recheio cremoso de frango desfiado com temperos naturais."
+              ]
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "2-2",
+          "title": "Calculadora da Refeição Livre",
+          "duration": "Ferramenta",
+          "type": "calculator",
+          "summary": "Monte seu prato, simule combos e copie o resumo direto para o seu check-in sem sair do orçamento diário.",
+          "videoType": "none",
+          "videoUrl": "",
+          "article": [],
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "id": "mod-3",
+      "numeral": "III",
+      "title": "Sono & Higiene do Sono",
+      "description": "Entenda como o sono controla seus hormônios de fome, recuperação muscular e decisões diárias.",
+      "inTrilha": true,
+      "lessons": [
+        {
+          "id": "3-1",
+          "title": "Sono e Higiene do Sono: O Guia Completo",
+          "duration": "Leitura 4 min",
+          "type": "guide",
+          "summary": "Como funcionam os ciclos do sono, o impacto na grelina/leptina e o passo a passo da manhã à noite para dormir melhor.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "videoPlaceholder": "Vídeo explicativo do Vinny sobre Sono e Higiene do Sono será adicionado aqui assim que gravado.",
+          "article": [
+            {
+              "heading": "Por que dormir bem vale tanto quanto treinar e fazer dieta",
+              "paragraphs": [
+                "O sono é uma necessidade biológica tão indispensável quanto a alimentação e a hidratação, mas costuma ser a primeira área negligenciada na rotina. Durante uma noite de qualidade, o cérebro e o corpo atravessam vários ciclos completos de aproximadamente 90 minutos cada. Cada ciclo passa pela Fase 1 (transição leve), Fase 2 (relaxamento e queda da temperatura corporal), Fase 3 (sono profundo, decisivo para a recuperação muscular, o sistema imunológico e a memória) e a Fase REM (essencial para cognição, criatividade e equilíbrio emocional).",
+                "O ideal para adultos é acumular entre 7 e 8 horas de sono por noite. A privação crônica cobra um preço alto: além de elevar o estresse, derrubar a imunidade e aumentar a propensão ao ganho de peso, dormir menos de 6 horas por noite está associado a um aumento de 12% no risco de morte prematura."
+              ]
+            },
+            {
+              "heading": "O impacto direto na dieta e no autocontrole",
+              "paragraphs": [
+                "Quem dorme mal sente na pele a dificuldade de seguir o plano alimentar — e isso tem explicação fisiológica. A falta de sono prejudica o córtex pré-frontal, a região do cérebro responsável pelo planejamento, controle emocional e tomada de decisão. O resultado imediato é mais impulsividade e menos autocontrole, abrindo espaço para escolhas alimentares ultraprocessadas e procrastinação.",
+                "Ao mesmo tempo, ocorre uma tempestade nos hormônios ligados à fome: o corpo passa a produzir mais grelina (o hormônio que estimula o apetite) e menos leptina (o hormônio da saciedade). Na prática, você sente mais fome ao longo do dia e tem muito mais vontade de buscar alimentos altamente calóricos."
+              ]
+            },
+            {
+              "heading": "Higiene do sono na prática: da hora que você acorda até deitar",
+              "paragraphs": [
+                "A higiene do sono começa logo ao abrir os olhos. Mantenha horários regulares para acordar e exponha-se à luz solar por 10 a 15 minutos pela manhã para calibrar seu ciclo circadiano e regular a produção noturna de melatonina.",
+                "À noite, evite refeições pesadas perto da hora de deitar — procure jantar até as 20h ou, no mínimo, 1h30 antes de dormir para não atrapalhar a digestão. Pelo menos 1h30 antes de ir para a cama, reduza drasticamente o contato com telas (celular, TV e computador), pois a luz azul inibe a liberação de melatonina. Troque as luzes brancas do quarto por iluminação amarelada e crie o hábito de ler um livro físico para ajudar o cérebro a desacelerar."
+              ]
+            },
+            {
+              "heading": "Ritual noturno, suplementos naturais e corte de estimulantes",
+              "paragraphs": [
+                "Para condicionar o organismo a desligar, construa um ritual noturno consistente: um banho morno, um chá relaxante (como camomila ou erva-cidreira), alguns minutos de respiração profunda, meditação ou até mesmo áudio relaxante (como ASMR) sinalizam ao sistema nervoso que é hora de descansar. Caso utilize suplementos naturais — como melatonina (sempre com orientação profissional) ou ashwagandha — encaixe-os dentro dessa rotina regular.",
+                "Por fim, fique atento aos estimulantes ocultos no dia a dia: evite café e chá preto após as 14h, e corte tereré ou chimarrão após as 18h, pois todos contêm cafeína que permanece ativa por horas. E não se engane com o álcool: embora dê sensação de sonolência no início, ele fragmenta a arquitetura do sono e destrói sua qualidade restauradora."
+              ]
+            }
+          ],
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "id": "mod-4",
+      "numeral": "IV",
+      "title": "Organização & Marmitas",
+      "description": "Técnicas profissionais de preparo, resfriamento rápido e descongelamento para marmitas sem água.",
+      "inTrilha": true,
+      "lessons": [
+        {
+          "id": "4-1",
+          "title": "Como Manter a Qualidade e Sabor das Marmitas Congeladas",
+          "duration": "Leitura 5 min",
+          "type": "guide",
+          "summary": "O passo a passo para cozinhar, resfriar abaixo de 10 °C, congelar a -18 °C e descongelar preservando textura de comida fresca.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "videoPlaceholder": "Espaço reservado para vídeo complementar sobre organização de marmitas.",
+          "article": [
+            {
+              "heading": "Escolha dos ingredientes e ponto de cocção",
+              "paragraphs": [
+                "Preparar marmitas com textura e sabor de comida feita na hora não depende de sorte, mas de técnica desde a compra dos alimentos. Dê preferência a proteínas magras e firmes — como frango em cubos, patinho moído, peixe branco e carne magra grelhada — e carboidratos que mantêm a estrutura após o descongelamento, como arroz integral, batata-doce cozida, mandioquinha e macarrão integral al dente. Nos vegetais, prefira brócolis, cenoura, couve-flor e vagem cozidos no vapor, evitando ingredientes com muita água livre como abobrinha e tomate cru.",
+                "Na panela, o segredo é cozinhar os alimentos até cerca de 90% do ponto ideal, pois o cozimento termina naturalmente quando você reaquecer a marmita. Sele as proteínas antes de finalizar para reter os sucos internos e cozinhe arroz e vegetais sem deixar caldo acumulado no fundo."
+              ]
+            },
+            {
+              "heading": "O segredo mais crítico: resfriamento rápido antes de fechar",
+              "paragraphs": [
+                "O erro número um que deixa as marmitas aguadas e com textura borrachuda é montá-las ou tampá-las ainda quentes. O vapor quente fica preso lá dentro, condensa na tampa e vira água sobre a comida.",
+                "Assim que terminar o preparo, espalhe os alimentos em assadeiras ou bandejas amplas para dissipar o calor de forma rápida e uniforme. Leve essas bandejas abertas à geladeira (sem tampa) por 30 a 40 minutos até que a temperatura caia abaixo de 10 °C. Só comece a montar os potes depois que tudo estiver completamente frio."
+              ]
+            },
+            {
+              "heading": "Montagem estratégica, embalagem e congelamento a -18 °C",
+              "paragraphs": [
+                "Com tudo frio, monte em camadas inteligentes: posicione o carboidrato embaixo ou na lateral como base, coloque a proteína sempre ao lado (nunca em cima do arroz ou purê, para não escorrer e encharcar) e finalize com os legumes cozidos. Se houver molhos, use potes com divisórias; saladas e folhas cruas devem ir sempre em potes separados. Um truque de chef é regar um fio de azeite ou manteiga clarificada sobre o arroz ou purê antes de fechar para evitar ressecamento. Lembre-se também de deixar um pequeno espaço livre abaixo da tampa para a expansão natural do alimento ao congelar.",
+                "Utilize apenas embalagens certificadas para freezer em polipropileno (PP) ou PET, retirando o máximo de ar possível antes de lacrar e etiquetando cada pote com data de preparo, tipo de refeição e ingredientes. Leve imediatamente ao freezer potente a -18 °C (preferencialmente frost-free), deixando espaço entre as marmitas nas primeiras 12 horas para o ar gelado circular — e nunca empilhe potes ainda quentes ou úmidos. Quanto mais rápido o congelamento, menores os cristais de gelo formados e mais intactas ficam as fibras dos alimentos."
+              ]
+            },
+            {
+              "heading": "Descongelamento seguro e toques extras de chef",
+              "paragraphs": [
+                "Um descongelamento errado estraga todo o trabalho anterior. Transfira a marmita do freezer para a geladeira de 8 a 12 horas antes de consumir — jamais descongele em temperatura ambiente, tanto pela textura quanto pela segurança alimentar. Na hora de comer, aqueça no micro-ondas por 3 a 5 minutos com a tampa semiaberta (para liberar o vapor) ou em banho-maria por 10 minutos em fogo médio. Em marmitas com molhos como carne ao molho ou estrogonofe, adicione 1 colher de sopa de água quente por cima antes de ir ao micro-ondas para reativar a cremosidade. E regra de ouro: alimentos descongelados nunca devem ser recongelados.",
+                "Para elevar ainda mais o nível: aplique algumas gotas de limão em carnes claras (frango e peixe) antes de congelar para preservar a cor e o frescor; controle o sal no preparo (sal em excesso puxa água durante o congelamento, então ajuste apenas na hora de aquecer); e prefira ervas secas como orégano, tomilho e alecrim, que resistem muito melhor ao freezer do que ervas frescas."
+              ]
+            }
+          ],
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "id": "mod-5",
+      "numeral": "V",
+      "title": "Treinos & Materiais Extras",
+      "description": "Planilhas de treino, divisões semanais e orientações de execução da consultoria.",
+      "inTrilha": false,
+      "lessons": [
+        {
+          "id": "5-1",
+          "title": "Planilhas de Treino & Orientações Gerais",
+          "duration": "Guia + 3 Planilhas",
+          "type": "guide",
+          "summary": "Baixe as planilhas de treino e entenda como aplicar séries preparatórias, worksets, cadência, descanso e mobilidade.",
+          "videoType": "youtube",
+          "videoUrl": "",
+          "videoPlaceholder": "Assim que o vídeo explicativo de treino for enviado pelo Vinny, ele ficará disponível aqui.",
+          "article": [
+            {
+              "heading": "Como executar suas séries: Warm Up, Feeder Sets e Worksets",
+              "paragraphs": [
+                "Para extrair o máximo resultado das planilhas sem desperdiçar energia ou comprometer a recuperação, respeite a função de cada série antes das séries válidas. Nas séries preparatórias (Warm Up), fique bem longe da falha — cerca de 5 a 6 repetições de reserva, usando 50% a 70% da carga para aquecer articulações e padrão motor. Nos Feeder Sets, faça uma aproximação com 2 a 3 repetições de reserva.",
+                "Já nas Working Sets (séries de trabalho), mantenha de 1 a 2 repetições de reserva nas primeiras séries e busque a falha muscular real na última série programada (sempre tentando 1 a 2 repetições a mais quando possível). Caso tenha dúvida sobre o conceito de repetições na reserva, assista ao vídeo de referência: https://youtu.be/LIhTAawDW_o."
+              ]
+            },
+            {
+              "heading": "Cadência e intervalos de descanso",
+              "paragraphs": [
+                "Mantenha a cadência controlada em todas as repetições: não acelere a ponto de perder a técnica do movimento, mas também não reduza demais a velocidade a ponto de prejudicar a produção de força.",
+                "O tempo de descanso deve acompanhar a faixa de repetições estipulada na sua ficha: para séries de 15 a 20 repetições, descanse de 1 min a 1 min 30s; para 12 a 15 repetições, de 2 min a 2 min 30s; e para séries pesadas de 3 a 12 repetições, respeite intervalos acima de 3 minutos."
+              ]
+            },
+            {
+              "heading": "Cardio, alongamentos diários e mobilidade",
+              "paragraphs": [
+                "Os alongamentos e mobilidades prescritos na planilha devem ser realizados todos os dias — inclusive nos dias em que você não treinar musculação — e o Stomach Vacuum deve ser feito ao menos 4 vezes por semana em jejum ao acordar ou antes de dormir.",
+                "Nos aeróbicos contínuos (LISS), o tempo só começa a contar após atingir a zona de frequência cardíaca alvo (BPM). No protocolo HIIT, faça 2 minutos de aquecimento, execute os tiros na zona alvo alternados com 1 minuto de descanso ativo e finalize com 3 minutos em velocidade mais baixa."
+              ]
+            }
+          ],
+          "attachments": []
+        }
+      ]
+    }
+  ]
+}
